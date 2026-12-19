@@ -61,8 +61,8 @@ aside a:hover {
 main {
     position: relative;
     width: 460px;
-    height: 260px;
-    margin: 170px auto;   /* espacio para que los cajones se deslicen */
+    height: 300px;
+    margin: 240px auto 170px;   
 }
 
 section {
@@ -70,7 +70,7 @@ section {
     z-index: 2;
     width: 100%;
     height: 100%;
-    padding-top: 24px;
+    padding-top: 12px;
     background-color: #f48fb1;
     border: 7px solid #ad1457;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
@@ -79,7 +79,7 @@ section {
 /* ---------- Cuaderno ---------- */
 .notebook {
     width: 170px;
-    height: 205px;
+    height: 190px;
     margin: 0 auto;
     padding: 34px 16px 20px 22px;
     background-color: #fff0f6;
@@ -151,13 +151,13 @@ figcaption {
 #top-drawer {
     top: -24px;
     left: 80px;
-    width: 300px;
-    height: 185px;
+    width: 340px;
+    height: 240px;
     padding-top: 30px;
 }
 
 #top-drawer:hover {
-    transform: translateY(-135px);
+    transform: translateY(-190px);
 }
 
 /* Cajón derecho: el de Samantha */
@@ -224,4 +224,9 @@ blockquote {
 
 #bottom-drawer:hover {
     transform: translateY(135px);
+}
+
+section h2 {
+    margin: 0 0 6px;
+    font-size: 1.2rem;
 }
