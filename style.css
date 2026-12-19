@@ -185,3 +185,27 @@ figcaption {
     transform: rotate(-8deg);
     text-shadow: 2px 2px 0 #ffc1d9;
 }
+
+blockquote {
+    font-style: italic;
+    margin: 0 0 6px;
+}
+
+.song {
+    display: inline-block;
+    padding: 4px 6px;
+    background: #fff0f6;
+    color: #880e4f;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+#left-drawer {
+    left: -24px;
+    top: 25px;
+    width: 220px;
+    height: 210px;
+    padding-left: 30px;
+    padding-right: 32px;
+}
