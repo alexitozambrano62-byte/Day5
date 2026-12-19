@@ -209,3 +209,19 @@ blockquote {
     padding-left: 30px;
     padding-right: 32px;
 }
+
+#left-drawer:hover {
+    transform: translateX(-165px);
+}
+
+#bottom-drawer {
+    bottom: -24px;
+    left: 80px;
+    width: 300px;
+    height: 185px;
+    padding-bottom: 30px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(135px);
+}
